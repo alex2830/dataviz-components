@@ -10,9 +10,9 @@
 <link rel="stylesheet" href="../components/dataviz.css">
 <style>
 .topbar{background:var(--dv-navy);color:#fff;padding:14px 0}
-.topbar .wrap{display:flex;align-items:center;gap:26px}
+.topbar .wrap{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
 .topbar b{font-size:1.05rem;letter-spacing:.02em}
-.topbar nav{display:flex;gap:20px;font-size:.88rem}
+.topbar nav{display:flex;gap:20px;font-size:.88rem;flex-wrap:wrap}
 .topbar nav span{opacity:.75}.topbar nav span.on{opacity:1;border-bottom:2px solid #fff;padding-bottom:2px}
 .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
 main{padding:26px 0 60px}
@@ -47,10 +47,12 @@ footer{color:var(--dv-muted);font-size:.85rem;padding:0 0 40px}
   <div class="segment-strip" id="segs"></div>
 
   <h2>Budget Detail</h2>
+  <div class="dv-table-wrap">
   <table class="dv-table" id="tbl">
     <thead><tr><th>Division</th><th class="num">Planned (hrs)</th><th class="num">Available (hrs)</th><th class="num">Used (hrs)</th><th class="num">Utilization</th></tr></thead>
     <tbody></tbody>
   </table>
+  </div>
   <p style="font-size:.82rem;color:var(--dv-muted)">Click any column header to sort. Utilization = Used ÷ Planned.</p>
 </div></main>
 

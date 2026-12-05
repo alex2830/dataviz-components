@@ -34,6 +34,7 @@ h1,h2,h3{color:var(--dv-ink);margin:0}
 /* Division budget card (donut trio) */
 .div-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media(max-width:900px){.div-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.div-grid,.trend-grid{grid-template-columns:1fr}}
 .div-card{background:var(--dv-surface);border:1px solid var(--dv-line);border-radius:var(--dv-r);padding:16px;box-shadow:var(--dv-sh)}
 .div-card h3{font-size:.95rem;margin-bottom:12px}
 .div-card__donuts{display:flex;justify-content:space-between;gap:6px}
@@ -46,8 +47,10 @@ h1,h2,h3{color:var(--dv-ink);margin:0}
 .segment__name{font-size:.82rem;font-weight:500;color:var(--dv-ink)}
 .segment__sub{font-size:.72rem;color:var(--dv-muted)}
 
-/* Table */
-.dv-table{width:100%;border-collapse:collapse;background:var(--dv-surface);font-size:.88rem;border:1px solid var(--dv-line);border-radius:var(--dv-r);overflow:hidden}
+/* Table — wrap in .dv-table-wrap: the table scrolls horizontally inside the
+   page margin instead of stretching wider than the elements around it. */
+.dv-table-wrap{overflow-x:auto;border:1px solid var(--dv-line);border-radius:var(--dv-r);background:var(--dv-surface);max-width:100%}
+.dv-table{width:100%;min-width:620px;border-collapse:collapse;background:var(--dv-surface);font-size:.88rem}
 .dv-table th{text-align:left;padding:11px 14px;color:var(--dv-ink);border-bottom:2px solid var(--dv-line);cursor:pointer;user-select:none;white-space:nowrap}
 .dv-table th::after{content:"↕";margin-left:6px;color:var(--dv-muted);font-size:.7rem}
 .dv-table td{padding:10px 14px;border-bottom:1px solid var(--dv-line)}

@@ -33,4 +33,4 @@ Vanilla JS renderers in `components/dataviz.js` (+ `dataviz.css`); React version
 <script>InsightDeck.donut(document.getElementById('d'), {planned: 1150000, available: 120000, used: 230000}, 'Building Products');</script>
 ```
 
-MIT © Alex Burdier
+© 2026 Alex Camarena Burdier. All rights reserved — see LICENSE.

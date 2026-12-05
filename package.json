@@ -1,1 +1,15 @@
-{"author":"Alex Burdier","description":"InsightDeck — data-visualization components (budget donuts, trend cards, division cards, sortable tables) rebuilt from enterprise merchandising-dashboard patterns, with sample data.","keywords":["data-visualization","dashboard","svg","components","react"],"license":"MIT","main":"components/dataviz.css","name":"insightdeck-dataviz","version":"1.0.0"}
+{
+  "author": "Alex Burdier",
+  "description": "InsightDeck — data-visualization components (budget donuts, trend cards, division cards, sortable tables) rebuilt from enterprise merchandising-dashboard patterns, with sample data.",
+  "keywords": [
+    "data-visualization",
+    "dashboard",
+    "svg",
+    "components",
+    "react"
+  ],
+  "license": "UNLICENSED",
+  "main": "components/dataviz.css",
+  "name": "insightdeck-dataviz",
+  "version": "1.0.0"
+}
